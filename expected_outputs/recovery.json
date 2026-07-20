@@ -1,0 +1,21 @@
+{
+  "cv_accuracy": 0.491,
+  "heldout_accuracy": 0.5,
+  "chance": 0.167,
+  "cv_recall": {
+    "smooth": 0.41,
+    "fold": 0.49,
+    "continuous": 0.48,
+    "first_order": 0.61,
+    "switching": 0.47,
+    "scoring_artifact": 0.48
+  },
+  "heldout_recall": {
+    "smooth": 0.44,
+    "fold": 0.55,
+    "continuous": 0.49,
+    "first_order": 0.64,
+    "switching": 0.48,
+    "scoring_artifact": 0.4
+  }
+}

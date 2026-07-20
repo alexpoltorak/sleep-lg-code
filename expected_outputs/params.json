@@ -1,0 +1,74 @@
+{
+  "common": {
+    "dt": 0.01,
+    "kappa": 1.0,
+    "gamma": 1.0
+  },
+  "A": {
+    "potential": "quartic cusp: dpsi=-(psi^3+a psi-h)",
+    "a": -1.0,
+    "D": 0.005,
+    "sweep_rate_dh_dt_per_direction": 0.0002,
+    "h_range": [
+      -0.6,
+      0.6
+    ],
+    "steps_per_direction": 599999
+  },
+  "B": {
+    "potential": "pitchfork: dpsi=-(a psi+b psi^3)",
+    "b": 1.0,
+    "D": 0.005,
+    "a_grid_range": [
+      0.8,
+      -0.4
+    ],
+    "n_realizations": 12,
+    "traj_steps": 3000,
+    "burn_steps": 1500,
+    "autocorr_lag_time": 2.0
+  },
+  "C": {
+    "dynamics": "linearized: dpsi=-(a psi - kappa lap)",
+    "D": 0.005,
+    "N": 256,
+    "a_list": [
+      0.25,
+      0.18,
+      0.12,
+      0.08,
+      0.06
+    ],
+    "n_realizations": 5,
+    "burn_factor_x_tau": 8,
+    "n_samples": 20,
+    "fit_region": "0.1<C<0.85, r<N/4",
+    "measured_xi": [
+      1.98,
+      2.47,
+      2.92,
+      3.44,
+      3.73
+    ],
+    "predicted_xi": [
+      2.0,
+      2.36,
+      2.89,
+      3.54,
+      4.08
+    ]
+  },
+  "D": {
+    "dynamics": "dpsi=-(-|a| psi + b psi^3 + c psi^5)",
+    "absa_range": [
+      0.039810717055349734,
+      0.5011872336272722
+    ],
+    "D": 0.0002,
+    "n_realizations": 5,
+    "traj_steps": 3000,
+    "burn_steps": 2000,
+    "measured_exp_ordinary": 0.576,
+    "measured_exp_tricritical": 0.259
+  }
+}

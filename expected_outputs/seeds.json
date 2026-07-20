@@ -1,0 +1,34 @@
+{
+  "K_seeds_dynamics": 6,
+  "K_seeds_recovery": 5,
+  "onset_ordinary": [
+    0.555,
+    0.052
+  ],
+  "onset_tricritical": [
+    0.254,
+    0.008
+  ],
+  "xi_mean": [
+    1.92,
+    2.39,
+    2.64,
+    3.3,
+    3.69
+  ],
+  "xi_sd": [
+    0.078,
+    0.134,
+    0.109,
+    0.18,
+    0.239
+  ],
+  "recovery_cv": [
+    0.49,
+    0.005
+  ],
+  "recovery_heldout": [
+    0.491,
+    0.014
+  ]
+}
